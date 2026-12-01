@@ -76,7 +76,7 @@ end
 %% Plots
 figure(1);
 theme("light");
-title(tiledlayout(2, 1), 'Manufactured solution z = z_A sin(\\omegat) + C: 57 x OmniFlex 3000');
+title(tiledlayout(2, 1), 'Manufactured solution z = z_A sin(\omegat) + C: 57 x OmniFlex 3000');
 
 nexttile;
 plot(freqs, Tpipe, 'k', 'LineWidth', 1.5, 'DisplayName', 'Pipeline (closed form)');
